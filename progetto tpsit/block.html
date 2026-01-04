@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>BlockBlast</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #dbdbdbee );
+            margin: 0;
+            padding: 0;
+            color: #000000;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+        }
+
+        .info {
+            opacity: 0.9;
+        }
+
+        section {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #000000;
+        }
+
+        .rating {
+            font-size: 2em;
+            text-align: center;
+        }
+
+        .reviews {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .review-card {
+            background-color: #e0e0e0f5;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .review-card h3 {
+            margin: 0;
+            color: #000000;
+        }
+
+        .stars {
+            color: #000000;
+            margin: 8px 0;
+        }
+
+        footer {
+            text-align: center;
+            opacity: 0.6;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>BlockBlast</h1>
+       
+    </header>
+
+    <section>
+        <h2>Descrizione</h2>
+        <p>
+            Block Blast! è un videogioco di puzzle gratuito sviluppato da Hungry Studio,
+             diventato uno dei titoli mobile più scaricati al mondo nel corso del 2025. </p>
+    </section>
+
+    <section>
+        <h2>Valutazione Media</h2>
+        <div class="rating">⭐⭐⭐⭐☆ <br> 4.5 / 5</div>
+    </section>
+
+    <section>
+        <h2>Recensioni degli utenti</h2>
+
+        <div class="reviews">
+            <div class="review-card">
+                <h3>Mario</h3>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>Gioco semplice ma super rilassante. Perfetto per 
+                    passare il tempo senza stress, una partita tira l’altra.</p>
+            </div>
+
+            <div class="review-card">
+                <h3>Laura</h3>
+                <div class="stars">⭐⭐⭐⭐</div>
+                <p>All’inizio sembra facile, poi diventa davvero impegnativo. Ottimo per allenare la mente, anche se a volte è frustrante.</p>
+            </div>
+
+            <div class="review-card">
+                <h3>Giovanni</h3>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>Grafica pulita, gameplay immediato e poche distrazioni. Ideale quando vuoi staccare e giocare qualcosa di tranquillo</p>
+            </div>
+        </div>
+    </section>
